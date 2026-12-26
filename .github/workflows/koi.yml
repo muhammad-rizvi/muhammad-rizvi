@@ -11,7 +11,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: yalongwastaken/git-koi@main
+      - uses: yalongwastaken/git-koi@c8838f023aff380d9aeb24ea30315592b310efe4 # v1.0.2, last commit that works with the published release
         with:
           login: ${{ github.actor }}
           token: ${{ secrets.GITHUB_TOKEN }}
